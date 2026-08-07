@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "repro": "pnpm --filter ./pkg-a exec tsc && pnpm --filter ./pkg-b exec tsc"
+  }
+}

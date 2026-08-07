@@ -1,0 +1,14 @@
+{
+  "name": "pkg-a",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/*.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "devDependencies": {
+    "oxfmt": "catalog:",
+    "typescript": "catalog:"
+  }
+}

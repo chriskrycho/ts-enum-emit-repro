@@ -1,0 +1,7 @@
+packages:
+  - pkg-a
+  - pkg-b
+
+catalog:
+  oxfmt: ^0.62.0
+  typescript: ^7.0.2

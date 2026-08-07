@@ -1,0 +1,11 @@
+{
+  "name": "pkg-b",
+  "type": "module",
+  "dependencies": {
+    "pkg-a": "workspace:*"
+  },
+  "devDependencies": {
+    "oxfmt": "catalog:",
+    "typescript": "catalog:"
+  }
+}
